@@ -20,6 +20,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=N4dy4&limit=5&theme=rose_pine&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=N4dy4&icon=1&color=10)](https://visitcount.itsvg.in)
+[![Profile views](https://komarev.com/ghpvc/?username=N4dy4&color=ff69b4&style=for-the-badge)](https://github.com/N4dy4)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
