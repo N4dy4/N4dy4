@@ -1,8 +1,8 @@
-## Hi, I'm Nadya 💖
+##  ᥫ᭡. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. ୨୧ Hi, I'm Nadya  ᥫ᭡. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. ୨୧
 
-🎀 Computer Science student @ PSU Behrend<br/>
-🎀 Programmer and Research at the VAR Lab<br/>
-🎀 Working on undergraduate research in Machine Learning and Software Engineering<br/> 
+୨୧ Computer Science student @ PSU Behrend<br/>
+୨୧ Programmer and Research at the VAR Lab<br/>
+୨୧ Working on undergraduate research in Machine Learning and Software Engineering<br/> 
 
 
 ## 🌐 Socials:
